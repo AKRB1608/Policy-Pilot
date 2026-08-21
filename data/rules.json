@@ -1,0 +1,122 @@
+[
+  {
+    "rule_id": "R001",
+    "name": "Sales under $500 approval",
+    "description": "Auto-approve Sales expenses up to $500.",
+    "department": "Sales",
+    "category": null,
+    "minimum_amount": null,
+    "maximum_amount": 500.0,
+    "decision": "APPROVE",
+    "priority": 10,
+    "enabled": true
+  },
+  {
+    "rule_id": "R002",
+    "name": "High-value escalation",
+    "description": "Escalate any expense above $2,000 for human review.",
+    "department": null,
+    "category": null,
+    "minimum_amount": 2000.01,
+    "maximum_amount": null,
+    "decision": "ESCALATE",
+    "priority": 100,
+    "enabled": true
+  },
+  {
+    "rule_id": "R003",
+    "name": "Software over $1,000 review",
+    "description": "Escalate Software purchases above $1,000.",
+    "department": null,
+    "category": "Software",
+    "minimum_amount": 1000.01,
+    "maximum_amount": null,
+    "decision": "ESCALATE",
+    "priority": 80,
+    "enabled": true
+  },
+  {
+    "rule_id": "R004",
+    "name": "Expenses above $5,000 rejection",
+    "description": "Reject any expense above $5,000.",
+    "department": null,
+    "category": null,
+    "minimum_amount": 5000.01,
+    "maximum_amount": null,
+    "decision": "REJECT",
+    "priority": 120,
+    "enabled": true
+  },
+  {
+    "rule_id": "R005",
+    "name": "Training under $1,000 approval",
+    "description": "Auto-approve Training expenses up to $1,000.",
+    "department": null,
+    "category": "Training",
+    "minimum_amount": null,
+    "maximum_amount": 1000.0,
+    "decision": "APPROVE",
+    "priority": 20,
+    "enabled": true
+  },
+  {
+    "rule_id": "R006",
+    "name": "Travel under $1,500 approval",
+    "description": "Approve Travel expenses up to $1,500.",
+    "department": null,
+    "category": "Travel",
+    "minimum_amount": null,
+    "maximum_amount": 1500.0,
+    "decision": "APPROVE",
+    "priority": 30,
+    "enabled": true
+  },
+  {
+    "rule_id": "R007",
+    "name": "Marketing under $750 approval",
+    "description": "Approve Marketing expenses up to $750.",
+    "department": "Marketing",
+    "category": null,
+    "minimum_amount": null,
+    "maximum_amount": 750.0,
+    "decision": "APPROVE",
+    "priority": 25,
+    "enabled": true
+  },
+  {
+    "rule_id": "R008",
+    "name": "Finance purchases over $1,500 escalation",
+    "description": "Escalate Finance expenses over $1,500.",
+    "department": "Finance",
+    "category": null,
+    "minimum_amount": 1500.01,
+    "maximum_amount": null,
+    "decision": "ESCALATE",
+    "priority": 70,
+    "enabled": false
+  },
+  {
+    "rule_id": "R010",
+    "name": "Auto-approve Sales expenses up to $500.",
+    "description": "Auto-approve Sales expenses up to $500.",
+    "department": null,
+    "category": "Auto-approve Sales",
+    "minimum_amount": null,
+    "maximum_amount": null,
+    "decision": "APPROVE",
+    "priority": 50,
+    "enabled": true
+  },
+  {
+    "rule_id": "R012",
+    "name": "sales",
+    "description": "Auto-approve Sales expenses up to $1500.",
+    "department": null,
+    "category": "Auto-approve Sales",
+    "minimum_amount": null,
+    "maximum_amount": null,
+    "decision": "APPROVE",
+    "priority": 25,
+    "enabled": true
+  }
+]
